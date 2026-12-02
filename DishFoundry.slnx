@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DishFoundry.Api/DishFoundry.Api.csproj" />
+  <Project Path="Dishfoundry.Application/Dishfoundry.Application.csproj" />
+  <Project Path="Dishfoundry.Domain/Dishfoundry.Domain.csproj" />
+  <Project Path="Dishfoundry.Infrastructure/Dishfoundry.Infrastructure.csproj" />
+</Solution>
